@@ -69,9 +69,11 @@ jobs:
           elan toolchain install "$(cat lean-toolchain)"
           lake --version
           lake exe cache get
-      - name: Check polynomial identities with real Lean kernel
+      - name: Check polynomial identities and APSC vocabulary with real Lean kernel
         working-directory: formal/polynomial
-        run: lake env lean Main.lean
+        run: |
+          lake env lean Main.lean
+          lake env lean APSC.lean
       - uses: astral-sh/setup-uv@v7
         with:
           version: "0.9.11"
