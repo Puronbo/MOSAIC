@@ -214,3 +214,8 @@ alone is not a complete sandbox.
 ## Research modules
 
 - [Automated Planck-Scale Crawler (APSC)](docs/APSC_PLANCK_SCALE_CRAWLER.md): a speculative architecture for bounded-region observation, typed addressability, admissible state transformations, verification, relocation, twistor correspondence questions, and physical feasibility gates. Its Lean vocabulary is in `formal/polynomial/APSC.lean`.
+
+
+## Trust boundaries and Planck-boundary crawler research
+
+The research notes [trust boundaries and minimal authority (Theorems 350–351)](docs/RESOURCE_SUSTAINABILITY_TRUST_BOUNDARIES_350_351.md) formalize scoped trust, least privilege, revocation, compromise containment, and task-relative minimal authority. The speculative [Planck-boundary crawler model](docs/PLANCK_BOUNDARY_CRAWLER.md) separates boundary observation, state reconstruction, addressability, and controlled quantum-state modification; it explicitly records physical assumptions and feasibility gaps and does not claim a realizable Planck-scale device.
