@@ -322,3 +322,112 @@ A failure at one gate does not invalidate every abstract model, but it blocks st
 \]
 
 This separation is the main mathematical foundation for developing the automated Planck-scale crawler without assuming that its desired capabilities already exist.
+
+
+## 15. Theorem 356 — Addressable structure is defined by an observable algebra, not by an assumed pixel grid
+
+Let \(\mathcal A_{\mathrm{phys}}\) be the algebra of physical observables for the model, and let \(\mathcal A_{\partial}\subseteq\mathcal A_{\mathrm{phys}}\) be the subalgebra accessible through the proposed boundary interface.
+
+Define
+
+\[
+\rho\sim_{\partial}\sigma
+\iff
+\operatorname{Tr}(\rho A)=\operatorname{Tr}(\sigma A)
+\quad\text{for all }A\in\mathcal A_{\partial}.
+\]
+
+The boundary can distinguish states only up to these equivalence classes. It provides complete state discrimination relative to the physical theory only if equality on \(\mathcal A_{\partial}\) implies the chosen physical equivalence of states.
+
+**Proof.** If two non-equivalent states agree on every accessible observable, no procedure using only those observables can distinguish them. Conversely, if the accessible observable family separates all physical equivalence classes, the ideal expectation-value data distinguish those classes. Finite, noisy measurements still require a statistical reconstruction theorem.
+
+**Interpretation.** “Any part” should not initially mean every arbitrarily small spatial subvolume. At the Planck scale, such a subdivision is not established. It should mean every element of a specified addressable family of physical degrees of freedom or observables.
+
+## 16. Theorem 357 — Universal writing is restricted by the available control algebra
+
+For a finite-dimensional closed quantum model, suppose the crawler can apply Hamiltonians \(H_1,\ldots,H_m\) and generate evolutions from their controlled combinations. The generated dynamical Lie algebra is
+
+\[
+\mathfrak L=\operatorname{Lie}\{iH_1,\ldots,iH_m\}.
+\]
+
+Full unitary controllability up to global phase requires the generated algebra to be the full relevant \(\mathfrak{su}(d)\), after accounting for the model's constraints. If it is a proper subalgebra, universal unitary writing is not established.
+
+A simple obstruction is a conserved observable \(Q\) satisfying
+
+\[
+[H_j,Q]=0\qquad\text{for every }j.
+\]
+
+Then every generated unitary commutes with \(Q\), so the control cannot move a state between distinct eigenspaces of \(Q\).
+
+**Proof sketch.** Commutators and linear combinations of operators commuting with \(Q\) also commute with \(Q\). The generated Lie algebra therefore remains inside the commutant of \(Q\), and its exponentials preserve the eigenspace decomposition.
+
+**Qualification.** This is a finite-dimensional closed-system criterion. Open-system control, time-dependent constraints, gauge constraints, and quantum-gravity models require their own reachability analysis.
+
+## 17. Theorem 358 — Refining an address hierarchy refines distinguishability, but does not guarantee physical resolution
+
+Suppose two accessible observable algebras satisfy
+
+\[
+\mathcal A_1\subseteq\mathcal A_2.
+\]
+
+Then
+
+\[
+\rho\sim_{\mathcal A_2}\sigma
+\implies
+\rho\sim_{\mathcal A_1}\sigma.
+\]
+
+Thus the larger observable algebra can split equivalence classes that the smaller algebra could not distinguish. The reverse implication need not hold.
+
+**Proof.** Every observable in \(\mathcal A_1\) is also in \(\mathcal A_2\). Equality of expectation values on all of \(\mathcal A_2\) therefore entails equality on \(\mathcal A_1\).
+
+This is a mathematical refinement statement, not a physical guarantee that the larger algebra can be measured. More detailed access may require more energy, time, precision, computation, and may cause greater disturbance.
+
+A nested crawler architecture should therefore track, at each level:
+
+- the observable algebra actually available;
+- the physical equivalence classes it distinguishes;
+- the control algebra actually realizable;
+- the resource and disturbance cost;
+- the validity of the effective theory at that scale.
+
+## 18. Theorem 359 — A scan/write cycle requires a post-write verification state
+
+Let the initial state be \(\rho_0\), the measurement instrument be \(\mathcal I_y\), the selected control be \(\mathcal W_u\), and the post-write verification instrument be \(\mathcal V_z\).
+
+The actual sequence is
+
+\[
+\rho_0
+\xrightarrow{\mathcal I_y}
+\rho_y
+\xrightarrow{\mathcal W_u}
+\rho'_y
+\xrightarrow{\mathcal V_z}
+\rho''_{y,z}.
+\]
+
+A successful command submission is not itself evidence that the intended state change occurred. The crawler needs a verification predicate \(K(y,u,z)\) relating the observed outcomes to the target property, with a stated error model.
+
+**Result.** A write operation should be classified as requested, executed, verified, failed, or indeterminate. An indeterminate verification must not be silently upgraded to success.
+
+## 19. Updated crawler principle
+
+The crawler's operational capacity is not a single scalar “resolution.” It is a tuple:
+
+\[
+\mathfrak R_{\mathcal C}=
+(\mathcal A_{\partial},\mathfrak L,
+\mathcal E_{\mathrm{scan}},\mathcal E_{\mathrm{write}},
+\epsilon_{\mathrm{reconstruction}},
+\delta_{\mathrm{disturbance}},
+B_{\mathrm{resource}}).
+\]
+
+This separates accessible observables, controllable transformations, scan and write energy budgets, reconstruction error, disturbance, and total resource budget.
+
+A meaningful claim that the crawler can “scan or write any part” must specify the target family and establish both observational completeness and control reachability for that family. It cannot be inferred from the existence of an enclosing boundary alone.
