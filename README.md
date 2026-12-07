@@ -210,3 +210,7 @@ A polynomial proof over `Int` does not establish rational-function domain
 preservation, denominator nonzeroness, inequalities, or canonical form. The
 Lean subprocess also requires deployment-level resource isolation; a timeout
 alone is not a complete sandbox.
+
+## Research modules
+
+- [Automated Planck-Scale Crawler (APSC)](docs/APSC_PLANCK_SCALE_CRAWLER.md): a speculative architecture for bounded-region observation, typed addressability, admissible state transformations, verification, relocation, twistor correspondence questions, and physical feasibility gates. Its Lean vocabulary is in `formal/polynomial/APSC.lean`.
