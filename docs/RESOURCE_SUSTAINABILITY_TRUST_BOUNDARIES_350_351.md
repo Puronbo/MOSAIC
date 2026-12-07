@@ -161,7 +161,7 @@ A trust policy should record:
 
 A valid signature authenticates a signed byte sequence relative to key assumptions. It does not by itself prove that the signer had authority, that the signed statement is true, or that the operation is safe.
 
-## 352. USRT state extension
+## USRT state extension
 
 Extend the prior trust state with task-relative authority and explicit delegation:
 
