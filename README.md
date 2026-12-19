@@ -213,6 +213,7 @@ alone is not a complete sandbox.
 
 ## Research modules
 
+- [USRT experiment 735 — Search, exploration, and information value](docs/USRT_EXP_735_SEARCH_EXPLORATION.md): a proposed, safety-gated framework for information-seeking configuration selection, with explicit uncertainty, reachability, validation, and evidence limits.
 - [Automated Planck-Scale Crawler (APSC)](docs/APSC_PLANCK_SCALE_CRAWLER.md): a speculative architecture for bounded-region observation, typed addressability, admissible state transformations, verification, relocation, twistor correspondence questions, and physical feasibility gates. Its Lean vocabulary is in `formal/polynomial/APSC.lean`.
 
 
